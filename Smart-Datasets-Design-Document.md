@@ -4,6 +4,7 @@ Smart datasets allow the user to expose a computed dataset an existing source da
 
 The basic config for this dataset is:
 
+```
 {
   "type": "smart_dataset",  
   "name": "publish.enrichedpeople",
@@ -11,6 +12,7 @@ The basic config for this dataset is:
   "dataset": "core.people",
   "transform" : "base64==",  
 }
+```
  
 The transform is encoded in base64 and is a javascript script that can make use of all the query context functions to interact with data in the datahub. 
 
