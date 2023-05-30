@@ -18,14 +18,14 @@ The transform is encoded in base64 and is a javascript script that can make use 
 
 The script must implemented the following signature such that it can be called by the smart dataset Go machinery.
 
-`
+```
 function apply_transform(entities) {
    // code in here
 
    // return array of entities
    return entities
 }
-`
+```
 
 As well as the basic ability to reshape entities on the way out of the datahub we also consider some other functions that are exposed as first class constructs.
 
@@ -35,6 +35,7 @@ As well as the basic ability to reshape entities on the way out of the datahub w
 
 Some of how these could look are sketched below
 
+```
 {
   "schema" : "http://data.mimiro.io/cima/v1.0.0/egcl.json",
   "validation_type" : "strict | open",
@@ -55,3 +56,4 @@ Some of how these could look are sketched below
     }
   ]
 }
+```
